@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd *)",
+      "Bash(nohup *)",
+      "Bash(sleep *)",
+      "Bash(curl *)",
+      "Bash(python3 *)",
+      "Bash(echo *)",
+      "Bash(pkill *)"
+    ]
+  },
+  "$version": 3
+}
